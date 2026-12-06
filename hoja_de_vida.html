@@ -9,20 +9,19 @@
   body {
     font-family: "Noto Sans", Arial, sans-serif;
     color: #2b2b2b;
-    font-size: 9.6pt;
-    line-height: 1.38;
+    font-size: 9.4pt;
+    line-height: 1.36;
   }
-  .page { width: 8.5in; height: 11in; padding: 0.5in 0.6in 0.4in; }
-  header { border-bottom: 2px solid #1f3a5f; padding-bottom: 9px; margin-bottom: 4px; }
+  .page { width: 8.5in; height: 11in; padding: 0.45in 0.6in 0.35in; }
+  header { border-bottom: 2px solid #1f3a5f; padding-bottom: 8px; margin-bottom: 4px; }
   h1 { font-size: 21pt; letter-spacing: 1px; color: #1f3a5f; font-weight: 700; }
   .subtitle { font-size: 10.5pt; color: #555; margin-top: 1px; }
   .contact { margin-top: 6px; font-size: 9pt; color: #333; }
   .contact span + span::before { content: "·"; margin: 0 8px; color: #999; }
-  .availability { font-size: 9pt; color: #1f3a5f; font-weight: 600; margin-top: 3px; }
   h2 {
     font-size: 10pt; text-transform: uppercase; letter-spacing: 1.4px;
     color: #1f3a5f; border-bottom: 1px solid #c9d2dc;
-    padding-bottom: 2px; margin: 11px 0 5px;
+    padding-bottom: 2px; margin: 10px 0 5px;
   }
   p.profile { text-align: justify; }
   .item { margin-bottom: 6px; }
@@ -35,7 +34,9 @@
   li::marker { color: #1f3a5f; }
   .cols { display: flex; gap: 28px; }
   .cols > div { flex: 1; }
-  .label { font-weight: 700; color: #1f3a5f; font-size: 9pt; margin-bottom: 1px; }
+  table.skills { width: 100%; border-collapse: collapse; }
+  table.skills td { padding: 1.5px 0; vertical-align: top; }
+  table.skills td.k { width: 1.75in; font-weight: 700; color: #1f3a5f; font-size: 9pt; }
 </style>
 </head>
 <body>
@@ -43,93 +44,86 @@
 
 <header>
   <h1>JUAN SEBASTIÁN SÁNCHEZ</h1>
-  <div class="subtitle">Estudiante de Física · Universidad Distrital Francisco José de Caldas</div>
+  <div class="subtitle">Estudiante de Física · Docencia en ciencias y análisis de datos</div>
   <div class="contact">
     <span>Bogotá, D.C.</span><span>310 797 4430</span><span>zolarpunk@gmail.com</span><span>Instagram: @cocomplejidad</span>
   </div>
-  <div class="availability">Disponibilidad: 21 a 24 horas semanales, turnos rotativos, fines de semana y festivos</div>
 </header>
 
 <h2>Perfil</h2>
 <p class="profile">
-  Estudiante de décimo semestre de Física, puntual, organizado y con buena actitud de servicio. Tengo experiencia
-  atendiendo clientes en mi propio emprendimiento, recibiendo público en eventos universitarios y explicando
-  con paciencia a estudiantes como monitor académico. Trabajo bien en equipo y bajo presión, y aprendo rápido
-  procesos y estándares nuevos. Quiero aportar al equipo de KFC un servicio amable y ágil, cumpliendo las
-  normas de calidad e higiene, y estoy dispuesto a certificarme en manipulación de alimentos.
+  Estudiante de décimo semestre de Física en la Universidad Distrital Francisco José de Caldas, con enfoque en
+  física computacional, sistemas complejos y educación en ciencias. Fue monitor académico durante dos periodos,
+  en los que preparó y dirigió sesiones de refuerzo y laboratorios de física y matemáticas. Como analista de datos
+  en consultoría, procesó y analizó datos operativos con Python para apoyar decisiones de logística. Desarrolla
+  software científico para datos astronómicos y presentó un póster en el congreso ENREDANDO 2026 en Viçosa, Brasil.
+  Se caracteriza por explicar con claridad, trabajar bien en equipo y aprender rápido. Busca oportunidades como
+  docente o analista de datos.
 </p>
 
 <h2>Experiencia</h2>
 
 <div class="item">
-  <div class="row"><div><span class="role">Fundador y atención al cliente</span> <span class="org">· Isol.arte (Instagram: @insolarte)</span></div><span class="date">Ene 2026 – actualidad</span></div>
-  <ul>
-    <li>Atiendo directamente a cada cliente: entiendo lo que necesita, lo asesoro y hago seguimiento hasta la entrega.</li>
-    <li>Gestiono pedidos, inventario de insumos, control de calidad y tiempos de entrega.</li>
-    <li>Diseño y fabrico piezas personalizadas con modelado e impresión 3D.</li>
-  </ul>
-</div>
-
-<div class="item">
   <div class="row"><div><span class="role">Analista de datos</span> <span class="org">· S&amp;GM Consulting (Zona Franca Panapark)</span></div><span class="date">May 2025 – Oct 2025</span></div>
   <ul>
-    <li>Analicé el flujo de visitantes y de personal para identificar horas pico y cuellos de botella.</li>
-    <li>Preparé reportes y gráficos en Python para mejorar la logística interna y el control de acceso.</li>
+    <li>Procesó, limpió y analizó estadísticamente bases de datos de flujo de visitantes y movimientos de personal.</li>
+    <li>Identificó horas pico, patrones de tráfico y cuellos de botella para mejorar la logística interna y el control de acceso.</li>
+    <li>Elaboró reportes ejecutivos y visualizaciones en Python (Pandas, Matplotlib) para la toma de decisiones.</li>
   </ul>
 </div>
 
 <div class="item">
   <div class="row"><div><span class="role">Monitor académico de Física (dos periodos)</span> <span class="org">· Universidad Distrital</span></div><span class="date">2022 – 2024</span></div>
   <ul>
-    <li>Preparé y dirigí sesiones de refuerzo y laboratorios de mecánica clásica, electromagnetismo y matemáticas.</li>
-    <li>Apoyé la organización de la Semana de la Ciencia: recepción de asistentes, conferencistas y expositores en
-      varios espacios de la ciudad, incluido el Planetario de Bogotá.</li>
-    <li>Diseñé y organicé los formatos de los planes de estudio de asignaturas de varios semestres.</li>
+    <li>Preparó y dirigió sesiones de refuerzo y laboratorios de mecánica clásica, electromagnetismo y matemáticas,
+      con apoyo de simulaciones en Python y MATLAB.</li>
+    <li>Diseñó talleres, guías de ejercicios y sesiones de preparación para evaluaciones, en apoyo a los docentes titulares.</li>
+    <li>Diseñó y organizó los formatos de los planes de estudio de asignaturas de varios semestres.</li>
+    <li>Apoyó la organización de la Semana de la Ciencia, incluida la recepción de conferencistas y expositores en el Planetario de Bogotá.</li>
   </ul>
 </div>
 
 <div class="item">
-  <div class="row"><div><span class="role">Desarrollador e investigador</span> <span class="org">· Proyecto Astro Quipu, Universidad Distrital</span></div><span class="date">Nov 2025 – actualidad</span></div>
+  <div class="row"><div><span class="role">Desarrollador de software científico e investigador</span> <span class="org">· Proyecto Astro Quipu</span></div><span class="date">Nov 2025 – actualidad</span></div>
   <ul>
-    <li>Desarrollo una plataforma web de código abierto para procesar y visualizar datos astronómicos.</li>
+    <li>Diseña y despliega una plataforma web de código abierto (Streamlit, Flask, Render) para procesar y visualizar
+      catálogos astronómicos de SDSS, DESI y NASA ESI.</li>
+    <li>Implementa algoritmos numéricos, análisis de redes complejas y modelos de aprendizaje automático
+      (PyTorch, OpenCV, NetworkX) en Python, C++ y Fortran.</li>
+  </ul>
+</div>
+
+<div class="item">
+  <div class="row"><div><span class="role">Fundador</span> <span class="org">· Isol.arte (Instagram: @insolarte)</span></div><span class="date">Ene 2026 – actualidad</span></div>
+  <ul>
+    <li>Atiende directamente a los clientes, gestiona pedidos e inventario y controla la calidad y los tiempos de entrega.</li>
+    <li>Diseña y fabrica piezas personalizadas con modelado 3D (Blender) e impresión 3D.</li>
   </ul>
 </div>
 
 <h2>Actividad académica</h2>
 <ul>
-  <li>Presenté un póster en el último congreso de redes y sistemas complejos (ENREDANDO 2026) en Viçosa, Brasil.</li>
+  <li>Presentó un póster en ENREDANDO 2026, congreso de redes y sistemas complejos, en Viçosa, Brasil.</li>
   <li>Integrante del grupo de estudio Cocomplejidad (@cocomplejidad).</li>
 </ul>
 
 <h2>Educación</h2>
 <div class="item">
   <div class="row"><div><span class="role">Física</span> <span class="org">· Universidad Distrital Francisco José de Caldas</span></div><span class="date">2021 – en curso (décimo semestre)</span></div>
+  <div class="org">Profundización en minería de datos con Python.</div>
 </div>
 <div class="item">
   <div class="row"><div><span class="role">Bachiller</span> <span class="org">· Colegio Pedro de Heredia</span></div><span class="date">2017</span></div>
 </div>
 
 <h2>Habilidades</h2>
-<div class="cols">
-  <div>
-    <div class="label">Personales</div>
-    <ul>
-      <li>Servicio y atención al cliente</li>
-      <li>Trabajo en equipo y bajo presión</li>
-      <li>Puntualidad y manejo del tiempo</li>
-      <li>Comunicación clara y aprendizaje rápido</li>
-    </ul>
-  </div>
-  <div>
-    <div class="label">Técnicas</div>
-    <ul>
-      <li>Excel y manejo de inventarios y pedidos</li>
-      <li>Python (Pandas, NumPy, Matplotlib), LaTeX</li>
-      <li>Diseño 3D (Blender) e impresión 3D</li>
-      <li>Español nativo</li>
-    </ul>
-  </div>
-</div>
+<table class="skills">
+  <tr><td class="k">Programación</td><td>Python, C++, Fortran, MATLAB; Git; aplicaciones web con Streamlit y Flask</td></tr>
+  <tr><td class="k">Análisis de datos</td><td>Pandas, NumPy, Scikit-learn, Matplotlib, PyTorch, NetworkX, Excel, Jupyter</td></tr>
+  <tr><td class="k">Física y modelado</td><td>Simulación numérica, física computacional, redes y sistemas complejos</td></tr>
+  <tr><td class="k">Docencia y divulgación</td><td>Diseño de talleres y guías, clases de refuerzo, charlas y presentaciones; LaTeX</td></tr>
+  <tr><td class="k">Personales</td><td>Comunicación clara, trabajo en equipo, organización y aprendizaje rápido</td></tr>
+</table>
 
 <h2>Referencias</h2>
 <div class="cols">
